@@ -80,7 +80,7 @@ jobs:
           # run that waited its turn behind the other landing workflow must
           # build on what that one landed, or its own fast-forward is refused.
           ref: ${{ github.ref }}
-      - uses: prefix-dev/setup-pixi@v0.11.2
+      - uses: prefix-dev/setup-pixi@v0.11.3
 
       - name: Generate conda environment files
         run: pixi run conda-generate
