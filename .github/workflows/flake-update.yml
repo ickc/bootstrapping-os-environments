@@ -40,7 +40,7 @@ jobs:
     timeout-minutes: 20
     steps:
       - uses: actions/checkout@v7
-      - uses: cachix/install-nix-action@v31
+      - uses: cachix/install-nix-action@v32
         with:
           github_access_token: ${{ github.token }}
       - name: Evaluate every darwinConfiguration
@@ -63,7 +63,7 @@ jobs:
           # run that waited its turn behind the other landing workflow must
           # build on what that one landed, or its own fast-forward is refused.
           ref: ${{ github.ref }}
-      - uses: cachix/install-nix-action@v31
+      - uses: cachix/install-nix-action@v32
         with:
           github_access_token: ${{ github.token }}
       - name: Update flake.lock
