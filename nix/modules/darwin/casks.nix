@@ -111,6 +111,8 @@
   "visual-studio-code"
   # Native desktop client for WhatsApp
   "whatsapp"
+  # Open-source version of the X.Org X Window System
+  "xquartz"
   # Multiplayer code editor
   "zed"
   # Video communication and virtual meeting platform
