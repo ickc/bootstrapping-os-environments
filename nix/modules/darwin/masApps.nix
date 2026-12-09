@@ -32,7 +32,6 @@
   "SMARTReporter" = 509148961;
   "Spark Desktop" = 6445813049;
   "Speedtest" = 1153157709;
-  "Strongbox" = 897283731;
   "Surfshark" = 1437809329;
   "Tabs to Links" = 1451408472;
   "Tailscale" = 1475387142;
