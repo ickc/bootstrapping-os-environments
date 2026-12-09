@@ -77,6 +77,8 @@
   # "jellyfin-media-player"
   # Menu bar manager
   "jordanbaird-ice"
+  # Password manager app
+  "keepassxc"
   # ZSA keyboard firmware flasher
   "keymapp"
   # App providing offline access to Wikipedia and many other web sites
