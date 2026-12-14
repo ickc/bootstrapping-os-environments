@@ -3,10 +3,6 @@
   "adobe-creative-cloud"
   # Automatic tiling window manager similar to xmonad
   "amethyst"
-  # Multi-track audio editor and recorder
-  "audacity"
-  # E-books management software
-  "calibre"
   # OpenAI's official ChatGPT desktop app
   "chatgpt"
   # Anthropic's official Claude AI desktop app
@@ -17,50 +13,15 @@
   "dropbox"
   # Web browser
   "firefox"
-  "font-andika"
-  "font-cardo"
-  "font-charis-sil"
-  "font-computer-modern"
-  "font-doulos-sil"
-  "font-et-book"
-  "font-ezra-sil"
-  "font-fira-code"
-  "font-fira-code-nerd-font"
-  "font-fira-mono"
-  "font-fira-sans"
-  "font-fontawesome"
-  "font-gentium-plus"
-  "font-han-nom-a"
-  "font-hanamin"
-  "font-hasklug-nerd-font"
   "font-jetbrains-mono-nerd-font"
-  "font-latin-modern"
-  "font-latin-modern-math"
   "font-noto-sans-cjk"
   "font-noto-serif-cjk"
-  "font-outfit"
-  "font-scheherazade"
-  "font-source-code-pro"
-  "font-source-sans-3"
-  "font-source-serif-4"
-  "font-tex-gyre-adventor"
-  "font-tex-gyre-bonum"
-  "font-tex-gyre-bonum-math"
-  "font-tex-gyre-chorus"
-  "font-tex-gyre-cursor"
-  "font-tex-gyre-heros"
-  "font-tex-gyre-pagella"
-  "font-tex-gyre-pagella-math"
   "font-tex-gyre-schola"
   "font-tex-gyre-schola-math"
-  "font-tex-gyre-termes"
-  "font-tex-gyre-termes-math"
   # Terminal emulator that uses platform-native UI and GPU acceleration
   "ghostty"
   # Desktop client for GitHub repositories
   "github"
-  # Native client for GitHub Copilot
-  "github-copilot-app"
   # Web browser
   "google-chrome"
   # Client for the Google Drive storage service
@@ -71,44 +32,29 @@
   "grandperspective"
   # Free and open-source media player
   "iina"
-  # Vector graphics editor
-  "inkscape"
-  # Jellyfin desktop client
-  # "jellyfin-media-player"
   # Menu bar manager
   "jordanbaird-ice"
   # Password manager app
   "keepassxc"
   # ZSA keyboard firmware flasher
   "keymapp"
-  # App providing offline access to Wikipedia and many other web sites
-  # "kiwix"
-  # Free cross-platform office suite, fresh version
-  "libreoffice"
   # Bible study software
   "logos"
   # Full TeX Live distribution with GUI applications
   "mactex"
   # Meet, chat, call, and collaborate in just one place
   "microsoft-teams"
-  # Open-source music notation software
-  # "musescore"
   # App to write, plan, collaborate, and get organised
   "notion"
   # Knowledge base that works on top of a local folder of plain text Markdown files
   "obsidian"
-  # Environment for statistical computing and graphics
-  # "r-app"
   # Move and resize windows using keyboard shortcuts or snap areas
   "rectangle"
-  # Data science software focusing on R and Python
-  # "rstudio"
+  "rex-app"
   # Tool to format memory cards complying with the SD File System spec
   "sdformatter"
   # Instant messaging application focusing on security
   "signal"
-  # Virtual machines UI using QEMU
-  "utm"
   # Open-source code editor
   "visual-studio-code"
   # Native desktop client for WhatsApp
