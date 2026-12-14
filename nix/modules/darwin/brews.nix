@@ -5,6 +5,4 @@
   "macmon"
   # Mac App Store command-line interface
   "mas"
-  # Swiss-army knife of markup format conversion
-  "pandoc"
 ]
