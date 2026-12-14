@@ -13,10 +13,15 @@
   "dropbox"
   # Web browser
   "firefox"
+  # JetBrains Mono patched with Nerd Fonts developer icons
   "font-jetbrains-mono-nerd-font"
+  # Sans serif typeface for Chinese, Japanese and Korean
   "font-noto-sans-cjk"
+  # Serif typeface for Chinese, Japanese and Korean
   "font-noto-serif-cjk"
+  # Schoolbook-style serif based on Century Schoolbook
   "font-tex-gyre-schola"
+  # Mathematics font for TeX Gyre Schola
   "font-tex-gyre-schola-math"
   # Terminal emulator that uses platform-native UI and GPU acceleration
   "ghostty"
@@ -50,6 +55,7 @@
   "obsidian"
   # Move and resize windows using keyboard shortcuts or snap areas
   "rectangle"
+  # Terminal multiplexer with persistent sessions
   "rex-app"
   # Tool to format memory cards complying with the SD File System spec
   "sdformatter"
