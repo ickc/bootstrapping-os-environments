@@ -57,8 +57,6 @@
   "signal"
   # Open-source code editor
   "visual-studio-code"
-  # Native desktop client for WhatsApp
-  "whatsapp"
   # Open-source version of the X.Org X Window System
   "xquartz"
   # Multiplayer code editor
