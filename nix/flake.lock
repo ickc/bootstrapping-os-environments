@@ -56,16 +56,16 @@
         ]
       },
       "locked": {
-        "lastModified": 1792800221,
-        "narHash": "sha256-53jIZEWNh96irEXhsMZFoNhLJgGSU3nYl1i4wFQHAsU=",
+        "lastModified": 1797252468,
+        "narHash": "sha256-RpQgyPtFW4L4zZZYpK9+lYGLnEv7MmT4BhuyOrfdN6E=",
         "owner": "LnL7",
         "repo": "nix-darwin",
-        "rev": "d31953cf55f9027a56e9be938daf5db8c5655663",
+        "rev": "c1aad647490cfae6c4228ca0e1f475ae34a90191",
         "type": "github"
       },
       "original": {
         "owner": "LnL7",
-        "ref": "nix-darwin-26.05",
+        "ref": "nix-darwin-26.11",
         "repo": "nix-darwin",
         "type": "github"
       }
@@ -90,16 +90,16 @@
     },
     "nixpkgs": {
       "locked": {
-        "lastModified": 1796559641,
-        "narHash": "sha256-l2Bb4yDrKxCKSA+1riKxNOzsd3S3M8ev1OjyO5RS5pk=",
+        "lastModified": 1797080969,
+        "narHash": "sha256-L0ftnmuVahkJmsciVZgEChUDmaefVvmLyFd9hgdQ90M=",
         "owner": "NixOS",
         "repo": "nixpkgs",
-        "rev": "04967369f959c95053d8a64d7b979bbdcc65e677",
+        "rev": "58e53358af19e473a0a55e705e06bcd553336db3",
         "type": "github"
       },
       "original": {
         "owner": "NixOS",
-        "ref": "nixpkgs-26.05-darwin",
+        "ref": "nixpkgs-26.11",
         "repo": "nixpkgs",
         "type": "github"
       }
