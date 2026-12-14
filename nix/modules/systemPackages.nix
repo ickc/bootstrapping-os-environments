@@ -13,14 +13,11 @@ with pkgs;
   bat-extras.batpipe
   bat-extras.batwatch
   bat-extras.prettybat
-  # bottom
   btop
-  # code2prompt
   coreutils-full
   cloudflared
   delta
   devbox
-  # diffoscope
   difftastic
   diffutils
   direnv
@@ -48,7 +45,6 @@ with pkgs;
   gnused
   gnutar
   go-task
-  # gpsbabel
   graphviz
   gron
   gzip
@@ -62,7 +58,6 @@ with pkgs;
   jq
   less
   libarchive
-  # libimobiledevice
   librsvg
   lsd
   lux
@@ -77,7 +72,6 @@ with pkgs;
   nixfmt
   nmap
   onefetch
-  # openai-whisper
   whisper-cpp
   opencc
   pam-reattach
