@@ -9,8 +9,11 @@
   environment.systemPackages = import ./systemPackages.nix { inherit pkgs pkgs-unstable; };
   homebrew = {
     enable = true;
-    onActivation.cleanup = "zap";
-    onActivation.upgrade = true;
+    onActivation = {
+      autoUpdate = false;
+      upgrade = true;
+      cleanup = "zap";
+    };
     masApps = import ./darwin/masApps.nix;
     brews = import ./darwin/brews.nix;
     casks = import ./darwin/casks.nix;
