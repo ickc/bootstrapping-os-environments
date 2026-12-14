@@ -24,19 +24,17 @@ with pkgs;
   dua
   duti
   entr
-  epubcheck
   exiftool
   f3
   fastfetch
   fd
-  ffmpeg_7
+  ffmpeg
   file
   findutils
   fish
   fzf
   gawk
   gh
-  ghostscript
   git
   git-lfs
   gnugrep
@@ -44,41 +42,26 @@ with pkgs;
   gnupatch
   gnused
   gnutar
-  go-task
   graphviz
-  gron
   gzip
-  html-tidy
   htop
   hyperfine
   imagemagick
   inetutils
   iperf
   joshuto
-  jq
   less
   libarchive
-  librsvg
   lsd
-  lux
   mediainfo
   mediainfo-gui
-  mermaid-cli
-  minify
   mosh
   nano
   nil
   nixd
   nixfmt
   nmap
-  onefetch
-  whisper-cpp
-  opencc
-  pam-reattach
   parallel
-  pdf2svg
-  poppler-utils
-  potrace
   procps
   ripgrep
   rsync
@@ -88,17 +71,11 @@ with pkgs;
   smartmontools
   sshuttle
   starship
-  streamlink
   time
   tmux
   tokei
-  units
-  verapdf
-  w3m
   wakeonlan
-  wdiff
   wget
   which
-  yt-dlp
   zsh
 ]
