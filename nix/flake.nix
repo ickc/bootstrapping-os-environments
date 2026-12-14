@@ -29,7 +29,7 @@
     }:
     let
       mkHost =
-        hostName: system: stateVersion:
+        profileName: system: stateVersion:
         let
           pkgs-unstable = import inputs.nixpkgs-unstable {
             inherit system;
@@ -40,7 +40,7 @@
           inherit system;
           specialArgs = { inherit self inputs pkgs-unstable; };
           modules = [
-            ./hosts/${hostName}.nix
+            ./hosts/${profileName}.nix
             { system.stateVersion = stateVersion; }
           ];
         };

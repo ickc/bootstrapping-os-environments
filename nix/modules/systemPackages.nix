@@ -1,7 +1,7 @@
 # List packages installed in system profile. To search by name, run:
 # $ nix-env -qaP | grep wget
 # Usage:
-#   environment.systemPackages = import ./packages.nix { inherit pkgs; };
+# environment.systemPackages = import ./systemPackages.nix { inherit pkgs pkgs-unstable; };
 { pkgs, pkgs-unstable }:
 with pkgs;
 [

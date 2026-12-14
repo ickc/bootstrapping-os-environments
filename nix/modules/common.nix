@@ -10,6 +10,7 @@
   homebrew = {
     enable = true;
     onActivation.cleanup = "zap";
+    onActivation.upgrade = true;
     masApps = import ./darwin/masApps.nix;
     brews = import ./darwin/brews.nix;
     casks = import ./darwin/casks.nix;
