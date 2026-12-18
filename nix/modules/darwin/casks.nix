@@ -7,6 +7,8 @@
   "chatgpt"
   # Anthropic's official Claude AI desktop app
   "claude"
+  # Anthropic's AI agent desktop app
+  "claude-duet"
   # Virtual monitor for screen sharing
   "deskpad"
   # Client for the Dropbox cloud storage service
