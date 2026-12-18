@@ -15,8 +15,6 @@
   "dropbox"
   # Web browser
   "firefox"
-  # Geometric coding typeface based on Iosevka
-  "font-ioskeley-mono"
   # Monospaced coding face with a tall lowercase and programming ligatures
   "font-jetbrains-mono"
   # Sans serif typeface for Chinese, Japanese and Korean
