@@ -15,12 +15,12 @@
   "firefox"
   # Geometric coding typeface based on Iosevka
   "font-ioskeley-mono"
-  # JetBrains Mono patched with Nerd Fonts developer icons
-  "font-jetbrains-mono-nerd-font"
   # Sans serif typeface for Chinese, Japanese and Korean
   "font-noto-sans-cjk"
   # Serif typeface for Chinese, Japanese and Korean
   "font-noto-serif-cjk"
+  # Icon-only font providing Nerd Fonts symbols for terminal fallback
+  "font-symbols-only-nerd-font"
   # Schoolbook-style serif based on Century Schoolbook
   "font-tex-gyre-schola"
   # Mathematics font for TeX Gyre Schola
