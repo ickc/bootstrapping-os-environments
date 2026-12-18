@@ -13,6 +13,8 @@
   "dropbox"
   # Web browser
   "firefox"
+  # Geometric coding typeface based on Iosevka
+  "font-ioskeley-mono"
   # JetBrains Mono patched with Nerd Fonts developer icons
   "font-jetbrains-mono-nerd-font"
   # Sans serif typeface for Chinese, Japanese and Korean
