@@ -1,10 +1,10 @@
 # conda-lock files pinned by this commit, published as release assets.
-# tag: conda-2026.12.15
-# url: https://github.com/ickc/bootstrapping-os-environments/releases/download/conda-2026.12.15
-579a221444cf8dd2b793ba43a90b51ac253362c13634fad418ce3d15b10f91be  jupyterlab-lock.yml
-899eeb65a7385b839efb9a531292ad18dbc478e64d81fc78ddde3851f0af8d34  py311-lock.yml
-c699a02b89a92fc880dd77f2c5b75ec550e2963f3c8f7ccc63429803344a3908  py312-lock.yml
-d95ec334bcd1f037f93e6389b1581e7c6581dab747c270d5ad97d36dccd6cc18  py313-lock.yml
-97009cba4bbe2b5a64e91624e30f32281c5985848979195f802021c5d89b6b6b  py314-lock.yml
-f20f7b7d68727db552e747a93ca50f2cbeb774e4594c21720f831b0b777fa02b  py315-lock.yml
-dd2d63ccb3657a5db8e2de29eb24dc8e4d333beb697865026383bd7866911a3f  system-lock.yml
+# tag: conda-2026.12.21
+# url: https://github.com/ickc/bootstrapping-os-environments/releases/download/conda-2026.12.21
+79ec41935f3d08a3a81b0c80e2b165c1343ebb47f315753fcf9d6ed45280c39c  jupyterlab-lock.yml
+af312eacac99b9447b3282af25761ebfffbc4311f66c68477155763d13341f51  py311-lock.yml
+7cb2c980ef836ac0d9b6649dc445b687e692fbc726f3a9becda091c22f2d5bfc  py312-lock.yml
+3953e256e4dc09bafccd657240a25a6f57c19eded862e0a745b703d65be9781d  py313-lock.yml
+4d53fcbbc2104b71d22ad23b9347e9e0d0b08100100322c5e84e965b2277cd1b  py314-lock.yml
+19c5bb4b3bb01e181cd45776a2c4e4738c000c38f5d19dd8d4542424fdb0b809  py315-lock.yml
+12acbe001037ab2427faafc4a8af3bdbb46d0c65e387cb593b42979b42d937dd  system-lock.yml
